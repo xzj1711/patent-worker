@@ -1,0 +1,19 @@
+{
+  "version": "1.4.2",
+  "notes": "新增电脑端双栏登录页；内置应用内检查更新，后续版本可自动提示并下载安装。",
+  "publishedAt": "2026-12-18",
+  "platforms": {
+    "windows": {
+      "url": "https://github.com/xzj1711/patent-worker/releases/download/v1.4.2/PatentWorkbench-Setup-1.4.2.exe",
+      "sha256": "81d0c215486f64738553a5bb173ae6da59bd0f2e552b0ecbf561499810ab4178",
+      "size": 122122603,
+      "fileName": "PatentWorkbench-Setup-1.4.2.exe"
+    },
+    "android": {
+      "url": "https://github.com/xzj1711/patent-worker/releases/download/v1.4.2/PatentWorkbench-v1.4.2.apk",
+      "sha256": "a2b36a1faeeae8bd741b248658a037b88393831b813301386cda1c68a0554af3",
+      "size": 11292296,
+      "fileName": "PatentWorkbench-v1.4.2.apk"
+    }
+  }
+}
