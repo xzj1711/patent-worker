@@ -1,19 +1,19 @@
 {
-  "version": "1.4.5",
-  "notes": "新增期限到期提醒功能：每次打开或登录工作台时自动检查未来 3 天内、今天到期及已逾期且未处理的事项，弹出提醒窗并列出到期日期与剩余/逾期天数；内置 3 种可选提示音，支持试听、音量调节和总开关；同步发送 Windows 桌面通知或 Android 通知栏提醒；同一期限当天只提醒一次。",
-  "publishedAt": "2026-12-19",
+  "version": "1.4.6",
+  "notes": "修复上传新版本后仍显示旧版本为最新版本的问题：检查更新时自动为清单地址追加时间戳并禁用缓存，新增 GitHub 备用更新源；无更新时明确显示当前版本号。",
+  "publishedAt": "2026-12-18",
   "platforms": {
     "windows": {
-      "url": "https://github.com/xzj1711/patent-worker/releases/download/v1.4.5/PatentWorkbench-Setup-1.4.5.exe",
-      "sha256": "19c6469ca67d9ecd9ab9e78a72bb77f2cf09407b4103286d1b6fbce1e350890f",
-      "size": 122128705,
-      "fileName": "PatentWorkbench-Setup-1.4.5.exe"
+      "url": "https://github.com/xzj1711/patent-worker/releases/download/v1.4.6/PatentWorkbench-Setup-1.4.6.exe",
+      "sha256": "00b878e4ba580d812a759783bca7f88db8e1eb8c3ce80f609a737699395f8952",
+      "size": 122129311,
+      "fileName": "PatentWorkbench-Setup-1.4.6.exe"
     },
     "android": {
-      "url": "https://github.com/xzj1711/patent-worker/releases/download/v1.4.5/PatentWorkbench-v1.4.5.apk",
-      "sha256": "2365f9201639f226defc3f3968533cc4eadcec88e4fc976d59bf91efb180cc72",
-      "size": 11301740,
-      "fileName": "PatentWorkbench-v1.4.5.apk"
+      "url": "https://github.com/xzj1711/patent-worker/releases/download/v1.4.6/PatentWorkbench-v1.4.6.apk",
+      "sha256": "f82896ed36108a1a697573f37500a1cec99841fd13eecbb9777b0be03de2c66a",
+      "size": 11302080,
+      "fileName": "PatentWorkbench-v1.4.6.apk"
     }
   }
 }
