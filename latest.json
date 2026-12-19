@@ -1,19 +1,19 @@
 {
-  "version": "1.4.6",
-  "notes": "修复上传新版本后仍显示旧版本为最新版本的问题：检查更新时自动为清单地址追加时间戳并禁用缓存，新增 GitHub 备用更新源；无更新时明确显示当前版本号。",
-  "publishedAt": "2026-12-18",
+  "version": "1.4.7",
+  "notes": "字体升级为 Noto Sans SC；新增 4 套配色并支持 7 套主题统一切换（含登录页与出场动画）；极简淡入出场动画；新建案件支持导入 PDF/Word/TXT 自动填表并保存原文件、桌面拖拽建档；文书登记自动识别并一次保存附件；案件详情快捷操作与资料附件区；费用登记弹窗；批量导入模板与逐行错误提示；同步二维码扫码配对并自动登录电脑当前账号、同步错误提示、附件跨设备同步与状态提示；含附件完整备份恢复；报表导出 PNG/PDF。",
+  "publishedAt": "2026-12-19",
   "platforms": {
     "windows": {
-      "url": "https://github.com/xzj1711/patent-worker/releases/download/v1.4.6/PatentWorkbench-Setup-1.4.6.exe",
-      "sha256": "00b878e4ba580d812a759783bca7f88db8e1eb8c3ce80f609a737699395f8952",
-      "size": 122129311,
-      "fileName": "PatentWorkbench-Setup-1.4.6.exe"
+      "url": "https://github.com/xzj1711/patent-worker/releases/download/v1.4.7/PatentWorkbench-Setup-1.4.7.exe",
+      "sha256": "2ea223d66f"08c3cd1809915cce1f351f60ca031f4b0e192af736b4d4778c91d2",
+      "size: 126189293,
+      "fileName": "PatentWorkbench-Setup-1.4.7.exe"
     },
     "android": {
-      "url": "https://github.com/xzj1711/patent-worker/releases/download/v1.4.6/PatentWorkbench-v1.4.6.apk",
-      "sha256": "f82896ed36108a1a697573f37500a1cec99841fd13eecbb9777b0be03de2c66a",
-      "size": 11302080,
-      "fileName": "PatentWorkbench-v1.4.6.apk"
+      "url": "https://github.com/xzj1711/patent-worker/releases/download/v1.4.7/PatentWorkbench-v1.4.7.apk",
+      "sha256": "415e68375ee7b3d1b9f3bc00b5d143862546cdc6506445b63cbbac1b003fd1ae",
+      "size": 16185472,
+      "fileName": "PatentWorkbench-v1.4.7.apk"
     }
   }
 }
