@@ -5,8 +5,8 @@
   "platforms": {
     "windows": {
       "url": "https://github.com/xzj1711/patent-worker/releases/download/v1.4.7/PatentWorkbench-Setup-1.4.7.exe",
-      "sha256": "2ea223d66f"08c3cd1809915cce1f351f60ca031f4b0e192af736b4d4778c91d2",
-      "size: 126189293,
+      "sha256": "2ea223d66f08c3cd1809915cce1f351f60ca031f4b0e192af736b4d4778c91d2",
+      "size": 126189293,
       "fileName": "PatentWorkbench-Setup-1.4.7.exe"
     },
     "android": {
