@@ -1,19 +1,20 @@
+
 {
-  "version": "1.4.2",
-  "notes": "新增电脑端双栏登录页；内置应用内检查更新，后续版本可自动提示并下载安装。",
-  "publishedAt": "2026-12-18",
+  "version": "1.4.3",
+  "notes": "优化体验并修复 8 项问题：改密后弹窗遮挡登录页、更换配对码无反应、流程登记文书默认类型不匹配、流程页切换案件重复请求、报表本月新增口径、流程待办不可勾选、首次注册页返回登录无反应、30 天内到期筛选遗漏 7 天内案件。",
+  "publishedAt": "2026-12-19",
   "platforms": {
     "windows": {
-      "url": "https://github.com/xzj1711/patent-worker/releases/download/v1.4.2/PatentWorkbench-Setup-1.4.2.exe",
-      "sha256": "81d0c215486f64738553a5bb173ae6da59bd0f2e552b0ecbf561499810ab4178",
-      "size": 122122603,
-      "fileName": "PatentWorkbench-Setup-1.4.2.exe"
+      "url": "https://github.com/xzj1711/patent-worker/releases/download/v1.4.3/PatentWorkbench-Setup-1.4.3.exe",
+      "sha256": "68a866e0004c8c02c4b7b99c78b910d4e7d8401457f198c1c6f394f52c448642",
+      "size": 122123637,
+      "fileName": "PatentWorkbench-Setup-1.4.3.exe"
     },
     "android": {
-      "url": "https://github.com/xzj1711/patent-worker/releases/download/v1.4.2/PatentWorkbench-v1.4.2.apk",
-      "sha256": "a2b36a1faeeae8bd741b248658a037b88393831b813301386cda1c68a0554af3",
-      "size": 11292296,
-      "fileName": "PatentWorkbench-v1.4.2.apk"
+      "url": "https://github.com/xzj1711/patent-worker/releases/download/v1.4.3/PatentWorkbench-v1.4.3.apk",
+      "sha256": "97ab8f70600d2f8a5c003dec78cb5157271894e672849c8134d79a61991b93a3",
+      "size": 11294017,
+      "fileName": "PatentWorkbench-v1.4.3.apk"
     }
   }
 }
